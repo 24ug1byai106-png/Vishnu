@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Vishnu Karanth 👋<br>An AI enthusiast who enjoys building intelligent systems, interactive web apps, and creative tech projects that solve real-world problems.
+Hi, I’m Vishnu Karanth 👋<br>An AI enthusiast who enjoys building intelligent systems, interactive web apps, and creative tech projects that solve real-world problems
 
 
 ## 🌐 Socials:
